@@ -189,16 +189,6 @@ More data is the single biggest improvement you can make. Here's how:
 
 The more distinct area levels you include, the better the model generalizes. Even 3-4 runs would significantly improve on the current 2-run setup.
 
-## Current Results (2-run training)
-
-| Metric | Run 1 (gt 2.91 cm²) | Run 2 (gt 6.00 cm²) |
-|--------|---------------------|---------------------|
-| Model avg | 5.88 cm² | 6.44 cm² |
-| Model relative error | 102% | 7.4% |
-| Baseline method avg | 7.63 cm² | 7.48 cm² |
-| Baseline relative error | 162% | 24.6% |
-
-The model significantly outperforms the raw baseline method on Run 2 and shows it can learn the segmentation task. With more training data, the Run 1 accuracy should improve substantially.
 
 ## Next Steps
 
